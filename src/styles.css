@@ -1,0 +1,64 @@
+/* You can add global styles to this file, and also import other style files */
+/* ====== 🌙 MODO OSCURO GLOBAL ====== */
+body.dark-mode {
+  background-color: #0e0e10;
+  color: #f5f5f5;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+body.dark-mode h2 {
+  color: #ffffff;
+}
+
+body.dark-mode input[type="text"] {
+  background-color: #1b1b1f;
+  border-color: #5a5a5a;
+  color: #f5f5f5;
+}
+
+body.dark-mode input[type="text"]:focus {
+  border-color: #5e9cff;
+  box-shadow: 0 0 8px rgba(94, 156, 255, 0.5);
+}
+
+/* Tarjetas */
+body.dark-mode .card {
+  background-color: #1a1a1d;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.4);
+}
+
+body.dark-mode .card:hover {
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.55);
+  transform: translateY(-4px);
+}
+
+/* Título de la tarjeta */
+body.dark-mode .card-title {
+  color: #79a8ff;
+  font-weight: 600;
+}
+
+/* Texto de la tarjeta */
+body.dark-mode .card-text {
+  color: #e2e2e2;
+}
+
+body.dark-mode .card-text strong {
+  color: #ffffff;
+}
+
+/* Botón de cambio de tema */
+body.dark-mode .theme-toggle button {
+  background-color: #79a8ff;
+  color: #0e0e10;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  padding: 8px 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+body.dark-mode .theme-toggle button:hover {
+  background-color: #5e9cff;
+}

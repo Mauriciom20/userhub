@@ -1,0 +1,32 @@
+<div class="container mt-4">
+  <div class="theme-toggle">
+    <button (click)="toggleTheme()">
+        🌓 {{ isDarkMode ? 'Modo claro' : 'Modo oscuro' }}
+    </button>
+  </div>
+  
+  <h2>UserHub 👥</h2>
+
+  <input
+    type="text"
+    class="form-control mb-3"
+    placeholder="Filtrar por ciudad..."
+    [(ngModel)]="searchCity"
+  />
+
+  <div class="row">
+    <div
+      class="col-md-4"
+      *ngFor="let user of users | filterByCity: searchCity"
+    >
+      <div class="card mb-3 shadow-sm">
+        <div class="card-body">
+          <h5 class="card-title">{{ user.name | capitalizeName }}</h5>
+          <p class="card-text"><strong>Ciudad:</strong> {{ user.address.city }}</p>
+          <p class="card-text"><strong>Email:</strong> {{ user.email }}</p>
+          <p class="card-text"><strong>Empresa:</strong> {{ user.company.name }}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
